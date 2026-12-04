@@ -315,6 +315,16 @@
           transform: translateY(0) scale(1);
         }
       }
+      @keyframes testimonial-fade-up {
+        0% {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
 
       .animate-float-slow {
         animation: float-slow 6s ease-in-out infinite;
@@ -345,6 +355,9 @@
       }
       .animate-photo-entrance {
         animation: photo-entrance 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+      .animate-testimonial-in {
+        animation: testimonial-fade-up 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
       }
 
       .typing-cursor {
@@ -463,6 +476,7 @@
         .animate-orbit-4,
         .animate-sphere-breathe,
         .animate-photo-entrance,
+        .animate-testimonial-in,
         .typing-cursor {
           animation: none !important;
         }
@@ -2389,6 +2403,196 @@
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- TESTIMONIALS (SAMPLE)                                                 -->
+        <!-- ===================================================================== -->
+        <section
+          id="testimonials"
+          class="relative bg-surface-section border-b border-outline py-20 lg:py-24 overflow-hidden"
+        >
+          <div
+            aria-hidden="true"
+            class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[560px] h-[280px] rounded-full bg-violet-glow/10 blur-[120px]"
+          ></div>
+
+          <div
+            class="max-w-7xl mx-auto px-5 md:px-12 relative z-10 flex flex-col gap-12"
+          >
+            <div
+              class="flex flex-col md:flex-row md:items-end justify-between gap-6"
+            >
+              <div class="flex flex-col gap-3">
+                <span
+                  class="font-mono text-label-sm text-light-purple uppercase tracking-widest"
+                  >TESTIMONIALS</span
+                >
+                <h2
+                  class="font-display text-display-md-mobile md:text-display-md text-on-surface"
+                >
+                  Testimonials
+                </h2>
+                <p class="font-headline text-headline-sm text-light-purple">
+                  What People Say About Working With Me
+                </p>
+              </div>
+              <p
+                class="font-body text-body-md text-text-secondary max-w-md text-pretty"
+              >
+                Sample collaborator testimonials highlighting teamwork,
+                problem-solving, and engineering commitment.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <!-- Sample Testimonial 1 -->
+              <article
+                class="tilt-card animate-testimonial-in group bg-surface-card/85 backdrop-blur-md border border-outline hover:border-secondary rounded-xl p-7 flex flex-col justify-between gap-6 transition-all duration-state-change hover:-translate-y-1 shadow-[0_16px_40px_rgba(9,8,13,0.55)]"
+              >
+                <div class="tilt-card-glow" aria-hidden="true"></div>
+                <div class="relative z-10 flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-3">
+                    <span
+                      class="material-symbols-outlined text-[28px] text-light-purple"
+                      aria-hidden="true"
+                      >format_quote</span
+                    >
+                    <span
+                      class="font-mono text-label-sm text-light-purple px-2.5 py-1 rounded bg-surface-elevated border border-outline"
+                      >Sample</span
+                    >
+                  </div>
+                  <p
+                    class="font-body text-body-md text-text-secondary leading-relaxed text-pretty"
+                  >
+                    &#34;Ahmed brings strong problem-solving skills and clean
+                    architecture to every sprint. He bridges responsive frontend
+                    polish with reliable backend logic and always steps up to
+                    help teammates debug tricky issues.&#34;
+                  </p>
+                </div>
+                <div
+                  class="relative z-10 flex items-center gap-3.5 pt-4 border-t border-outline/80"
+                >
+                  <div
+                    class="w-11 h-11 rounded-full bg-gradient-to-br from-primary/40 to-secondary/30 border border-secondary/60 flex items-center justify-center font-headline text-label-lg text-light-purple shrink-0"
+                  >
+                    OK
+                  </div>
+                  <div class="flex flex-col min-w-0">
+                    <h3
+                      class="font-headline text-label-lg text-on-surface truncate"
+                    >
+                      Omar Khaled
+                    </h3>
+                    <span
+                      class="font-mono text-label-sm text-text-secondary truncate"
+                      >Team Member</span
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <!-- Sample Testimonial 2 -->
+              <article
+                style="animation-delay: 100ms"
+                class="tilt-card animate-testimonial-in group bg-surface-card/85 backdrop-blur-md border border-outline hover:border-secondary rounded-xl p-7 flex flex-col justify-between gap-6 transition-all duration-state-change hover:-translate-y-1 shadow-[0_16px_40px_rgba(9,8,13,0.55)]"
+              >
+                <div class="tilt-card-glow" aria-hidden="true"></div>
+                <div class="relative z-10 flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-3">
+                    <span
+                      class="material-symbols-outlined text-[28px] text-light-purple"
+                      aria-hidden="true"
+                      >format_quote</span
+                    >
+                    <span
+                      class="font-mono text-label-sm text-light-purple px-2.5 py-1 rounded bg-surface-elevated border border-outline"
+                      >Sample</span
+                    >
+                  </div>
+                  <p
+                    class="font-body text-body-md text-text-secondary leading-relaxed text-pretty"
+                  >
+                    &#34;Working alongside Ahmed on full stack web applications
+                    was seamless. He communicates clearly, writes maintainable
+                    code, and stays committed to delivering well-structured
+                    features on schedule.&#34;
+                  </p>
+                </div>
+                <div
+                  class="relative z-10 flex items-center gap-3.5 pt-4 border-t border-outline/80"
+                >
+                  <div
+                    class="w-11 h-11 rounded-full bg-gradient-to-br from-primary/40 to-secondary/30 border border-secondary/60 flex items-center justify-center font-headline text-label-lg text-light-purple shrink-0"
+                  >
+                    MA
+                  </div>
+                  <div class="flex flex-col min-w-0">
+                    <h3
+                      class="font-headline text-label-lg text-on-surface truncate"
+                    >
+                      Mariam Adel
+                    </h3>
+                    <span
+                      class="font-mono text-label-sm text-text-secondary truncate"
+                      >Project Collaborator</span
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <!-- Sample Testimonial 3 -->
+              <article
+                style="animation-delay: 200ms"
+                class="tilt-card animate-testimonial-in group bg-surface-card/85 backdrop-blur-md border border-outline hover:border-secondary rounded-xl p-7 flex flex-col justify-between gap-6 transition-all duration-state-change hover:-translate-y-1 shadow-[0_16px_40px_rgba(9,8,13,0.55)] md:col-span-2 lg:col-span-1"
+              >
+                <div class="tilt-card-glow" aria-hidden="true"></div>
+                <div class="relative z-10 flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-3">
+                    <span
+                      class="material-symbols-outlined text-[28px] text-light-purple"
+                      aria-hidden="true"
+                      >format_quote</span
+                    >
+                    <span
+                      class="font-mono text-label-sm text-light-purple px-2.5 py-1 rounded bg-surface-elevated border border-outline"
+                      >Sample</span
+                    >
+                  </div>
+                  <p
+                    class="font-body text-body-md text-text-secondary leading-relaxed text-pretty"
+                  >
+                    &#34;Ahmed has a sharp eye for detail and a calm, structured
+                    approach to complex software problems. His dedication to
+                    continuous learning and supporting peers makes him a
+                    dependable collaborator.&#34;
+                  </p>
+                </div>
+                <div
+                  class="relative z-10 flex items-center gap-3.5 pt-4 border-t border-outline/80"
+                >
+                  <div
+                    class="w-11 h-11 rounded-full bg-gradient-to-br from-primary/40 to-secondary/30 border border-secondary/60 flex items-center justify-center font-headline text-label-lg text-light-purple shrink-0"
+                  >
+                    YT
+                  </div>
+                  <div class="flex flex-col min-w-0">
+                    <h3
+                      class="font-headline text-label-lg text-on-surface truncate"
+                    >
+                      Youssef Tarek
+                    </h3>
+                    <span
+                      class="font-mono text-label-sm text-text-secondary truncate"
+                      >Classmate</span
+                    >
+                  </div>
+                </div>
+              </article>
             </div>
           </div>
         </section>
